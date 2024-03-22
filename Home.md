@@ -1,3 +1,3 @@
-## Welcome to the sale-workflow wiki!
+## Welcome to the
 
 This is a test
